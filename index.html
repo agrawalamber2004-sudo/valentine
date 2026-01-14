@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Be My Valentine 💖</title>
+
+  <!-- Elegant Handwritten Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Indie+Flower&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Decorative Hearts -->
+  <div class="decor heart-1">❤</div>
+  <div class="decor heart-2">❤</div>
+  <div class="decor heart-3">❤</div>
+  <div class="decor heart-4">❤</div>
+
+  <!-- SCREEN 1 -->
+  <div class="screen active" id="screen1">
+    <h2>My Dearest 🌸</h2>
+    <h1>Will you be my Valentine?</h1>
+
+    <button onclick="showYes()">
+      <span>With All My Heart</span>
+      <span>❤</span>
+    </button>
+
+    <button onclick="showTryAgain()">
+      <span>Perhaps Another Moment</span>
+      <span>💔</span>
+    </button>
+  </div>
+
+  <!-- SCREEN 2 -->
+  <div class="screen" id="screen2">
+    <h1>One more thought, maybe? 🥺</h1>
+
+    <button onclick="goBack()">
+      <span>Let Me Feel It Again</span>
+      <span>❤</span>
+    </button>
+  </div>
+
+  <!-- SCREEN 3 -->
+  <div class="screen" id="screen3">
+    <h1>You Chose Love 💕</h1>
+    <p>These little surprises are made with love, just for you</p>
+
+    <div class="gifts">
+      <div class="gift" onclick="openGift(1)">🌹</div>
+      <div class="gift" onclick="openGift(2)">💌</div>
+      <div class="gift" onclick="openGift(3)">🎶</div>
+    </div>
+  </div>
+
+  <!-- GIFT 1 -->
+  <div class="screen" id="gift1">
+    <h1>A Rose, Just for You 🌹</h1>
+
+    <p>You are my calm in chaos and my joy in ordinary days.</p>
+    <p>No matter where life takes us, my heart will always find yours.</p>
+    <p>You are not a choice — you are my certainty.</p>
+
+    <button onclick="backToGifts()">
+      <span>Return Gently</span>
+      <span>❤</span>
+    </button>
+  </div>
+
+  <!-- GIFT 2 -->
+  <div class="screen" id="gift2">
+    <h1>Words I Carry for You 💖</h1>
+
+    <p>
+      Loving you feels natural, effortless, and endlessly warm.<br><br>
+      You bring light into my quiet moments and meaning into my days.
+      I feel lucky every time I think of you — luckier still to love you.<br><br>
+      Always you. Always us. ❤️
+    </p>
+
+    <button onclick="backToGifts()">
+      <span>Return Gently</span>
+      <span>❤</span>
+    </button>
+  </div>
+
+  <!-- GIFT 3 -->
+  <div class="screen" id="gift3">
+    <h1>This Melody Is Yours 🎶</h1>
+
+    <img src="girl.jpeg" class="girl-img" alt="Her Image">
+
+    <p>Close your eyes, listen softly, and feel what words cannot say 💞</p>
+
+    <audio id="loveSong" src="song.mp3"></audio>
+
+    <button onclick="restart()">
+      <span>Begin Again</span>
+      <span>❤</span>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
